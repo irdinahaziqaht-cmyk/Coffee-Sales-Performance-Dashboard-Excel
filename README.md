@@ -42,7 +42,7 @@ The Replace Values function in Power Query was used to standardise these categor
 
 ## Revenue Calculation
 Created a new Revenue column:
-Revenue = Quantity × Unit Price
+Revenue = Quantity × Unit Price.
 The calculation was created using Add Column → Standard → Multiply.
 The final dataset was then loaded back into Excel for PivotTable analysis and dashboard development.
 
